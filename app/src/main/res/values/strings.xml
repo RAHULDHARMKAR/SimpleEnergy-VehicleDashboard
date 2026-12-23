@@ -1,0 +1,34 @@
+<resources>
+    <string name="app_name">Vehicle Dashboard</string>
+    <string name="vehicles_title">Your vehicles</string>
+    <string name="refresh">Refresh</string>
+    <string name="retry">Retry</string>
+    <string name="loading_vehicles">Loading vehicles…</string>
+    <string name="fleet_heading">Electric mobility</string>
+    <string name="fleet_subtitle">Monitor your vehicles at a glance.</string>
+    <string name="vehicle_count">Vehicles: %1$d</string>
+    <string name="empty_title">No vehicles available</string>
+    <string name="empty_description">Refresh to check for available vehicles.</string>
+    <string name="estimated_range">Estimated range</string>
+    <string name="distance_km">%1$d km</string>
+    <string name="view_details">View vehicle details →</string>
+    <string name="online">Online</string>
+    <string name="offline">Offline</string>
+    <string name="battery_percent">Battery · %1$d%%</string>
+    <string name="low_battery">Low battery</string>
+    <string name="details_title">Vehicle details</string>
+    <string name="back">Back</string>
+    <string name="loading_details">Loading vehicle details…</string>
+    <string name="offline_telemetry">Vehicle offline. Showing last reported telemetry.</string>
+    <string name="battery_charge">Battery charge</string>
+    <string name="charge_percent">%1$d%%</string>
+    <string name="current_speed">Current speed</string>
+    <string name="speed_kph">%1$d km/h</string>
+    <string name="odometer">Odometer</string>
+    <string name="last_updated">Last updated</string>
+    <string name="error_connection">Connection unavailable. Try again.</string>
+    <string name="error_not_found">Vehicle not found.</string>
+    <string name="error_service">Service unavailable. Try again.</string>
+    <string name="error_invalid_request">Invalid vehicle selection.</string>
+    <string name="error_invalid_data">Unable to read vehicle data. Try again.</string>
+</resources>
